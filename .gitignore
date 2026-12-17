@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+
+# Local scan reports & outputs
+belgeler/
+
+# Compiled binaries (auto-built by baslat.bat)
+bin/
+*.exe
+
+# Python caches & virtualenvs
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs & local overrides
+*.log
+*.local.json
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
